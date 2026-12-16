@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>my first site</title>
+        <STYLE>
+            BODY {
+                FONT-FAMILY: Arial, sans-serif;
+                background-color: lightgoldenrodyellow;
+                text-align: center;
+            }
+            H1 {
+                COLOR: GREEN;
+            }
+            H2 {
+                COLOR: DARKRED;
+            }
+            IMG {
+                BORDER-RADIUS: 20PX;
+            }
+            ul {
+                list-style-position: inside;
+                padding: 0;
+            }
+        </STYLE>
+    </head>
+    <body>
+        <h1>HELLO GHANA</h1>
+        <P>THIS IS MY FIRST WEB PAGE.</P>
+        <H2>ABOUT ME</H2>
+        <P>MY NAME IS HIMANSHU</P>
+        <UL>
+            <LI>I WORK IN GHANA</LI>
+            <LI>I AM LEARNING CODE</LI>
+            <LI>I LIKE MUSIC</LI>
+        </UL>
+        <img src="photo.jpg" alt="MY PHOTO" WIDTH="300">
+        <BR>
+            <BUTTON ONCLICK="sayHello()">CLICK ME</BUTTON>
+            <P id="message"></P>
+            <a href="calculator.html">try my waakye calculator</a>
+            <script>
+                function sayHello() {
+                    document.getElementById("message").textContent = "Great!";
+                }
+            </script>
+    </body>
+</html>

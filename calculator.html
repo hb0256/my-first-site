@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>price calculator</title>   
+    </head>
+    <body>
+        <h1>waakye calculator</h1>
+        <p>One plate cost ghs 21</p>
+        <input id="quantity" type="number" min="1" value="1">
+        <button onclick="showtotal()">get total</button>
+        <p id="total"></p>
+        <a href="index.html">Back to home</a>
+        <script>
+            function showtotal() {
+                const quantity = document.getElementById("quantity").value;
+                const total = quantity * 21;
+                document.getElementById("total").textContent = "total: ghs " + total;
+            }
+        </script>
+    </body>
+</html>
